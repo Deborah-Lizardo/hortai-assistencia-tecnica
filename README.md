@@ -2,7 +2,7 @@
 
 Base de conhecimento e conteúdo de FAQs e tutoriais para um assistente conversacional de **hortas urbanas**, construídos com **Scrum e Kanban** por uma equipe de 3 pessoas, em integração com outros 3 times de desenvolvimento.
 
-Projeto acadêmico da disciplina **Gestão de Projetos e Metodologias Ágeis** (Ciência da Computação, PUCPR, 2026/2), dentro da plataforma integrada [Hort.IA](https://github.com/rpgouveia/hort-ia).
+Projeto acadêmico da disciplina **Gestão de Projetos e Metodologias Ágeis** (Ciência da Computação, PUCPR, 2026/2), como um dos módulos da plataforma integrada Hort.IA, desenvolvida por vários grupos da turma.
 
 > **English summary.** Knowledge base and FAQ/tutorial content for a conversational assistant for urban gardening. I acted as **Product Owner and sub-project manager** of a 3-person team, running 3 Scrum sprints with a Kanban board, negotiating scope and data contracts with the AI, Front-End and Back-End teams, and curating a source-traceable dataset (20 crops, 27 pests and diseases, 51 companion-planting relations, 25 sources, mostly institutional). Every data point cites source and page.
 
@@ -94,7 +94,7 @@ Projeto em grupo (Grupo 8, Módulo de Assistência Técnica Digital):
 - **Cecília Lucchesi Mardegan**
 - **Leonardo Lino Guedes**: curadoria inicial da base de conhecimento
 
-Disciplina ministrada pelo Prof. Rafael Carvalho Machado (PUCPR). A plataforma completa, com os módulos dos outros times, está em [rpgouveia/hort-ia](https://github.com/rpgouveia/hort-ia).
+Disciplina ministrada pelo Prof. Rafael Carvalho Machado (PUCPR). Os outros módulos da plataforma (IA, Front-End e Back-End) foram desenvolvidos por outros grupos. Repositório relacionado: [rpgouveia/hort-ia](https://github.com/rpgouveia/hort-ia), do Módulo de IA.
 
 ## Fontes e direitos
 
