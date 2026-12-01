@@ -1,0 +1,52 @@
+Planta A,Planta B,Relação,Quem age sobre quem,Evidência,Mecanismo / o que a fonte diz,Fonte,Status na base,Observação
+Abobrinha,Batata,Prejudica,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Abobrinha,Tomate,Ajuda,Abobrinha → Tomate,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Alface,Beterraba,Ajuda,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Alface,Cenoura,Ajuda,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Alface,Rabanete,Ajuda,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Alface,Repolho,Prejudica,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Alface,Salsa,Prejudica,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Batata,Cenoura,Prejudica,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,Conflito no dataset: relação direta prevaleceu sobre a herdada de grupo.
+Batata,Morango,Prejudica,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Batata,Tomate,Prejudica,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Beterraba,Couve,Ajuda,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,Expandido de grupo 'brassicas' no dataset.
+Beterraba,Repolho,Ajuda,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Beterraba,Tomate,Prejudica,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Cebolinha,Batata,Ajuda,Cebolinha → Batata,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,Expandido de grupo 'alliums'; grupo 'alliums' + grupo 'nightshades' no dataset.
+Cebolinha,Cenoura,Ajuda,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Cebolinha,Couve,Ajuda,Cebolinha → Couve,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,Expandido de grupo 'alliums' + grupo 'brassicas'; grupo 'brassicas' no dataset.
+Cebolinha,Pimentão,Ajuda,Cebolinha → Pimentão,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,Expandido de grupo 'alliums'; grupo 'alliums' + grupo 'nightshades' no dataset.
+Cebolinha,Repolho,Ajuda,Cebolinha → Repolho,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Cebolinha,Salsa,Prejudica,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,Expandido de grupo 'alliums' no dataset.
+Cebolinha,Tomate,Ajuda,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Cenoura,Pimentão,Ajuda,Cenoura → Pimentão,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,Expandido de grupo 'nightshades' no dataset.
+Cenoura,Rabanete,Prejudica,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Cenoura,Tomate,Ajuda,Cenoura → Tomate,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Couve,Morango,Prejudica,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,Expandido de grupo 'brassicas' no dataset.
+Couve,Pimentão,Prejudica,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Manjericão,Batata,Ajuda,Manjericão → Batata,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,Expandido de grupo 'nightshades' no dataset.
+Manjericão,Pimentão,Ajuda,Manjericão → Pimentão,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Manjericão,Tomate,Ajuda,Manjericão → Tomate,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Morango,Alface,Ajuda,Morango → Alface,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Morango,Pimentão,Prejudica,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Morango,Repolho,Prejudica,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,Expandido de grupo 'brassicas' no dataset.
+Morango,Tomate,Prejudica,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Pimentão,Repolho,Prejudica,Nos dois sentidos,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Rabanete,Abobrinha,Ajuda,Rabanete → Abobrinha,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Tomate,Repolho,Ajuda,Tomate → Repolho,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,Conflito no dataset: relação direta prevaleceu sobre a herdada de grupo.
+Salsa,Tomate,Ajuda,Salsa → Tomate,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Tomate,Pimentão,Ajuda,Tomate → Pimentão,Tradicional,,"Kaggle, Companion Plants (dataset)",draft,
+Alface,Cebolinha,Ajuda,Nos dois sentidos,Técnica,,"Embrapa, folder Plantas companheiras (Manaus-AM)",validated_by_atd,Fonte regional de Manaus-AM (clima amazonico); revalidar para clima subtropical  [origem: A01]
+Pimentão,Alface,Ajuda,Nos dois sentidos,Técnica,,"Embrapa, folder Plantas companheiras (Manaus-AM)",validated_by_atd,Fonte regional de Manaus-AM (clima amazonico); revalidar para clima subtropical  [origem: A03]
+Hortelã,Couve,Ajuda,Nos dois sentidos,Técnica,,"Embrapa, folder Plantas companheiras (Manaus-AM)",validated_by_atd,Fonte regional de Manaus-AM (clima amazonico); revalidar para clima subtropical  [origem: A14]
+Cebolinha,Coentro,Ajuda,Nos dois sentidos,Técnica,Consórcio aumenta a biodiversidade e ajuda no controle de pragas e doenças (afirmação geral da fonte),"Embrapa, portal Horta doméstica",validated_by_atd,[origem: A30]
+Coentro,Alface,Ajuda,Nos dois sentidos,Técnica,Consórcio aumenta a biodiversidade e ajuda no controle de pragas e doenças (afirmação geral da fonte),"Embrapa, portal Horta doméstica",validated_by_atd,[origem: A31]
+Cebolinha,Hortelã,Ajuda,Nos dois sentidos,Técnica,Consórcio aumenta a biodiversidade e ajuda no controle de pragas e doenças (afirmação geral da fonte),"Embrapa, portal Horta doméstica",validated_by_atd,[origem: A32]
+Cebolinha,Manjericão,Ajuda,Nos dois sentidos,Técnica,Consórcio aumenta a biodiversidade e ajuda no controle de pragas e doenças (afirmação geral da fonte),"Embrapa, portal Horta doméstica",validated_by_atd,[origem: A33]
+Couve,Alface,Prejudica,Couve → Alface,Pesquisa,"Extrato de folhas secas de couve reduziu muito a germinação da alface (teste em placa de Petri, sem plantio junto)","Unioeste, alelopatia da couve (artigo)",validated_by_atd,"Evidencia de LABORATORIO (germinacao em placa de Petri com extrato), nao de plantio consorciado  [origem: A41]"
+Couve,Rúcula,Prejudica,Couve → Rúcula,Pesquisa,Extrato de folhas secas de couve reduziu muito a germinação da rúcula (teste em placa de Petri),"Unioeste, alelopatia da couve (artigo)",validated_by_atd,"Evidencia de LABORATORIO (germinacao em placa de Petri com extrato), nao de plantio consorciado  [origem: A42]"
+Couve,Tomate,Prejudica,Couve → Tomate,Pesquisa,"Extrato de couve reduziu a germinação do tomate; a tabela do tomate no artigo é idêntica à da rúcula, possível erro de cópia, usar com cautela","Unioeste, alelopatia da couve (artigo)",validated_by_atd,"Evidencia de LABORATORIO (germinacao em placa de Petri com extrato), nao de plantio consorciado | ATENCAO: a tabela do tomate no artigo e identica a da rucula, possivel erro de copia na fonte  [origem: A43]"
+Hortelã,Rúcula,Prejudica,Hortelã → Rúcula,Pesquisa,"Extrato de folhas frescas reduziu a germinação da rúcula em concentrações altas (7,5% e 10%)","Unioeste, alelopatia da couve (artigo)",validated_by_atd,"A fonte trata de Mentha x piperita (hortela-pimenta) especificamente, mapeada para a cultura 'hortela' | Evidencia de LABORATORIO (germinacao em placa de Petri com extrato), nao de plantio consorciado  [origem: A44]"
+Hortelã,Cenoura,Prejudica,Hortelã → Cenoura,Pesquisa,"Extrato de folhas frescas reduziu a germinação da cenoura (5% e 7,5%)","Unioeste, alelopatia da couve (artigo)",validated_by_atd,"A fonte trata de Mentha x piperita (hortela-pimenta) especificamente, mapeada para a cultura 'hortela' | Evidencia de LABORATORIO (germinacao em placa de Petri com extrato), nao de plantio consorciado  [origem: A45]"
+Hortelã,Tomate,Prejudica,Hortelã → Tomate,Pesquisa,"Óleo essencial (não é a planta inteira) reduziu a germinação do tomate a partir de 0,5%; o extrato de folhas não reduziu","Unioeste, alelopatia da couve (artigo)",validated_by_atd,"A fonte trata de Mentha x piperita (hortela-pimenta) especificamente, mapeada para a cultura 'hortela' | Evidencia de LABORATORIO (germinacao em placa de Petri com extrato), nao de plantio consorciado  [origem: A46]"
+Hortelã,Manjericão,Prejudica,Hortelã → Manjericão,Pesquisa,Óleo essencial (não é a planta inteira) reduziu a germinação do manjericão a partir de 1%; o extrato de folhas não reduziu,"Unioeste, alelopatia da couve (artigo)",validated_by_atd,"A fonte trata de Mentha x piperita (hortela-pimenta) especificamente, mapeada para a cultura 'hortela' | Evidencia de LABORATORIO (germinacao em placa de Petri com extrato), nao de plantio consorciado  [origem: A47]"
